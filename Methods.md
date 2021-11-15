@@ -1,5 +1,5 @@
 ## Mouse Husbandry:
-The kumba _(Ku)_ allele of _Zic2_ [described in 8,10] was maintained on two distinct backgrounds by continuous backcross to either C3H/HeH or C57BL6/N mice.  For the production of staged embryos, 12 P.M. on the day of the appearance of the vaginal plug is designated 0.5 dpc. 
+The kumba _(Ku)_ allele of _Zic2_ (described in 8,10) was maintained on two distinct backgrounds by continuous backcross to either C3H/HeH or C57BL6/N mice.  For the production of staged embryos, 12 P.M. on the day of the appearance of the vaginal plug is designated 0.5 dpc. 
 ## Sample Preparation for 𝛍CT scanning via PTA staining:
 Embryos were dissected at 14.5 dpc and a PTA-based staining protocol was used to provide soft tissue contrast. Briefly, embryos were rinsed 5 times with MilliQ water and then placed in 2.5% PTA within a decreasing ethanol series (70% : 7 days, 50% : 24 hrs,  30% 24 hrs) and finally 2.5% PTA in 4% PFA, with the solutions changed daily.  μCT  scanning was performed on a Caliper Quantum FX micro-CT using the maximal source voltage (90kV), source current (200uA) and a field-of-view of 20 (voxel resolution of 40μm). After scanning, the reconstructions (i.e. the scans) were saved as DICOM (.dcm) files with a resolution of 512x512x512 voxels.
 ## Volumetric Analysis via LAMA: 
