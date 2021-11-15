@@ -1,4 +1,4 @@
-1. [Kinder, S. J. et al. The organizer of the mouse gastrula is composed of a dynamic population of  progenitor cells for the axial mesoderm. Development 128, 3623–3634 (2001).](https://pubmed.ncbi.nlm.nih.gov/11566865/)
+1. [Kinder, S. J. _et al._ The organizer of the mouse gastrula is composed of a dynamic population of  progenitor cells for the axial mesoderm. Development 128, 3623–3634 (2001).](https://pubmed.ncbi.nlm.nih.gov/11566865/)
 2. Solomon, B. et al. Analysis of genotype-phenotype correlations in human holoprosencephaly. Am. J. Med. Genet. C. Semin. Med. Genet. 154C, 133–141 (2010).
 3. Barratt, K. S. & Arkell, R. M. ZIC2 in Holoprosencephaly BT  - Zic family: Evolution, Development and Disease. in (ed. Aruga, J.) 269–299 (Springer Singapore, 2018). doi:10.1007/978-981-10-7311-3_14.
 4. Orioli, I. M. & Castilla, E. E. Epidemiology of holoprosencephaly: Prevalence and risk factors. Am. J. Med. Genet. Part C Semin. Med. Genet. 154C, 13–21 (2010).
