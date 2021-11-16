@@ -1,9 +1,5 @@
 # Welcome to the ASMR_Poster_Information wiki!
 
-## Methods Used: 
+Methods Used: https://github.com/dorkylever/ASMR_Poster_Information/wiki/Methods
 
-https://github.com/dorkylever/ASMR_Poster_Information/wiki/Methods
-
-## References: 
-
-https://github.com/dorkylever/ASMR_Poster_Information/wiki/References
+References: https://github.com/dorkylever/ASMR_Poster_Information/wiki/References
