@@ -2,5 +2,10 @@
 A PerkinElmer Quantum FX micro-CT is used to obtain scans within the Arkell laboratory and such, require additional computational processing: 
 Firstly these scans are converted to 8 bit, cropped, andthen the header information is corrected to match the population average model used within this model. 
 
-## Running LAMA with Modified Deformation Scheme
-It was discovered that use of a slightly different registration
+Population average construction:
+For LAMA to work efficiently, an ideal target needs to be created for each scan to be warped to and the resulting volumetric differences to be identified. Using a target that is too dissimilar from each scan can cause the registration process and hence the entire analysis, to fail. The ideal target should be a population averages of at least 16 μCT scans of wild type embryos from the same genetic background as the embryos used in the final analysis. As such, a new population average was generated within LAMA using the command lama_reg -c pop_avg.toml (code available at mia/Lama_bash_files/build_pop_avg.sh; pop_avg.toml is the confg file which specifies LAMA to build a population average - available at mia/LAMA_configs/po_avg.toml). Briefly, the population average is generated through a multi-stage and resolution registration process which warps each scan to an initial target (i.e. population average of wild type embryos from the C3H/HeH genetic background - available at mia/pop_aves/C3H-pop_avg.nrrd) and the population average becomes the average of each warped scan (new pop avg available at). 
+To label organs within the newly generated population average, labels from the C3H/HeH population average were warped on the 129S background using LAMA’s reverse registration process (code available at; config available at). Briefly this process warped 129S population average to match the C3H population average and then performed the warping in reverse on the original labels to generate the mouse atlas (i.e. organ labels) for 129S population average.
+Registration optimisation:
+•	To improve registration results, the deformation registrations were changed from 128_to_8 to 160_to_8 
+Two-way analysis of gene-environment interaction studies within LAMA: 
+The newly generated 129S population average and mouse atlas was then specified as the target for the gene-environment interaction study and LAMA analyses was then performed on both EtOH exposed and non-exposed wild type and mutant embryos with two way analysis being speficied within the configuration file (code and stuff available at). Briefly,  
